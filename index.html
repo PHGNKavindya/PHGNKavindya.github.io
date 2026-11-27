@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Nethmi Kavindya Geeganage — Data Science undergraduate portfolio.">
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Nethmi Kavindya Geeganage — Data Science undergraduate portfolio." name="description"/>
 <title>Nethmi Kavindya Geeganage | Data Science</title>
 <style>
 :root{--bg:#020606;--panel:#07100f;--text:#f4f7f6;--muted:#a4b0ae;--accent:#13dcae;--line:rgba(255,255,255,.085);--max:1160px}
@@ -98,58 +99,76 @@ footer{border-top:1px solid var(--line);padding:14px 0;color:#71817d;font-size:1
   .featured-project{padding:13px}
 }
 
+
+/* Expanded project portfolio cards */
+.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.projects-grid .project-card:not(.featured-project){min-height:230px;padding:20px;align-items:flex-start;gap:16px}
+.projects-grid .project-card:not(.featured-project) .project-icon{width:54px;height:54px;flex:none;font-size:23px}
+.projects-grid .project-card:not(.featured-project) .project-content{display:flex;flex-direction:column;min-height:185px}
+.projects-grid .project-card:not(.featured-project) h3{font-size:15px;line-height:1.45;margin:2px 0 9px}
+.projects-grid .project-card:not(.featured-project) p{font-size:12px;line-height:1.7;color:#aebbb7;margin:0 0 15px}
+.projects-grid .project-card:not(.featured-project) .project-foot{margin-top:auto;display:flex;gap:12px;align-items:flex-end;font-size:10.5px;line-height:1.6}
+.projects-grid .project-card:not(.featured-project):hover{border-color:rgba(19,220,174,.38);transform:translateY(-2px);transition:transform .2s,border-color .2s}
+@media(max-width:900px){.projects-grid{grid-template-columns:1fr}.projects-grid .project-card:not(.featured-project){min-height:unset}.projects-grid .project-card:not(.featured-project) .project-content{min-height:unset}}
+@media(max-width:650px){.projects-grid .project-card:not(.featured-project){padding:15px;gap:12px}.projects-grid .project-card:not(.featured-project) .project-icon{width:44px;height:44px;font-size:20px}.projects-grid .project-card:not(.featured-project) h3{font-size:13px}.projects-grid .project-card:not(.featured-project) p{font-size:11.5px}.projects-grid .project-card:not(.featured-project) .project-foot{font-size:10px}}
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="#home">NETHMI <span>KAVINDYA</span></a>
 <nav class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#activities">Activities</a><a href="#contact">Contact</a></nav>
-<a class="cv-btn" href="PHGN%20Kavindya_CV.pdf" download="PHGN Kavindya_CV.pdf">♙ &nbsp; Download CV</a></div></header>
+<a class="cv-btn" download="PHGN Kavindya_CV.pdf" href="PHGN%20Kavindya_CV.pdf">♙   Download CV</a></div></header>
 <main class="wrap">
 <div class="hero" id="home"><div class="hero-copy"><div class="hello">Hello, I'm</div><h1>NETHMI KAVINDYA <span>GEEGANAGE</span></h1><div class="role">Aspiring Data Scientist</div><div class="accent-line"></div>
 <p>I'm a passionate Data Science undergraduate with a strong interest in transforming data into meaningful insights. I enjoy building machine learning models, working with real-world data and creating interactive visualizations that solve practical problems.</p>
-<div class="actions"><a class="btn primary" href="#projects">View My Projects&nbsp; →</a><a class="btn secondary" href="#contact">✉ &nbsp; Contact Me</a></div>
-<div class="socials"><a href="https://linkedin.com/in/nethmi-kavindya" aria-label="LinkedIn">▣</a><a href="https://github.com/PHGNKavindya" aria-label="GitHub">◉</a><a href="mailto:nethmikavindyageeganage@gmail.com" aria-label="Email">✉</a></div></div>
+<div class="actions"><a class="btn primary" href="#projects">View My Projects  →</a><a class="btn secondary" href="#contact">✉   Contact Me</a></div>
+<div class="socials"><a aria-label="LinkedIn" href="https://linkedin.com/in/nethmi-kavindya">▣</a><a aria-label="GitHub" href="https://github.com/PHGNKavindya">◉</a><a aria-label="Email" href="mailto:nethmikavindyageeganage@gmail.com">✉</a></div></div>
 </div>
 <section id="about"><h2 class="section-title">About Me</h2><div class="about-layout"><p class="about-text">Motivated Data Science undergraduate at Sabaragamuwa University of Sri Lanka with a strong foundation in Python, data analysis, machine learning, NLP, and data visualization. Experienced in developing academic projects involving predictive modeling, text classification, and interactive dashboards using tools such as Scikit-learn, Power BI, and Tableau. Eager to apply analytical and technical skills to real-world problems through an internship.</p>
 <div class="focus-grid"><div class="focus-item"><div class="focus-icon">▥</div>Data Analysis</div><div class="focus-item"><div class="focus-icon">⚙</div>Machine Learning</div><div class="focus-item"><div class="focus-icon">▤</div>NLP</div><div class="focus-item"><div class="focus-icon">▥</div>Data Visualization</div></div></div></section>
-
 <section id="projects"><div class="section-title">Projects</div><div class="projects-grid">
-<article class="project-card featured-project"><div class="project-icon">🌦</div><div class="project-content"><h3>RiskWeave – Climate-Informed Dengue Risk Forecasting System</h3><p>Developing a district-level dengue risk forecasting system covering all 25 districts in Sri Lanka. Integrates historical dengue surveillance and climate data, with preprocessing, feature engineering, five machine-learning models evaluated through time-based validation, environmental anomaly detection, ERA5–ECMWF IFS comparative analysis, SHAP explainability, geospatial visualizations, and automated weather updates through Streamlit.</p><div class="project-foot"><span>Python | Pandas | Scikit-learn | XGBoost | Statsmodels | ERA5 | SHAP | GeoPandas | Folium | Streamlit</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">♧</div><div class="project-content"><h3>Job Market Skill Demand Analysis &amp; Career Recommendation</h3><p>NLP and machine learning system to analyze job-market skill demand and recommend suitable career paths.</p><div class="project-foot"><span>Python | Flask | React.js | NLP</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">♙</div><div class="project-content"><h3>AWS Customer Churn Prediction &amp; Analytics</h3><p>Customer churn prediction system integrating machine learning with AWS cloud services.</p><div class="project-foot"><span>Python | AWS | ML | Streamlit</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">▤</div><div class="project-content"><h3>Student Feedback Classification</h3><p>NLP-based system to classify student feedback by sentiment and review type.</p><div class="project-foot"><span>Python | NLP | Scikit-learn</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">↗</div><div class="project-content"><h3>Energy Consumption Prediction System</h3><p>Machine learning system to analyze historical energy consumption data and predict future energy demand.</p><div class="project-foot"><span>Python | ML | Data Analysis</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">◷</div><div class="project-content"><h3>Road Traffic Analysis Dashboard</h3><p>Interactive Power BI dashboard to analyze road traffic data and identify trends.</p><div class="project-foot"><span>Power BI | Data Analysis</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">‹/›</div><div class="project-content"><h3>Restaurant Management System</h3><p>Full-stack web application to manage menu items, reservations, orders and reviews.</p><div class="project-foot"><span>Laravel | PHP | MySQL | Bootstrap</span><span class="external">↗</span></div></div></article></div></section>
+<article class="project-card featured-project"><div class="project-icon">🌦</div><div class="project-content"><h3>RiskWeave – Climate-Informed Dengue Risk Forecasting System</h3><p>Developing a district-level dengue risk forecasting system covering all 25 districts in Sri Lanka. Integrates historical dengue surveillance and climate data, with preprocessing, feature engineering, five machine-learning models evaluated through time-based validation, environmental anomaly detection, ERA5–ECMWF IFS comparative analysis, SHAP explainability, geospatial visualizations, and automated weather updates through Streamlit.</p><div class="project-foot"><span>Python | Pandas | Scikit-learn | XGBoost | Statsmodels | ERA5 | SHAP | GeoPandas | Folium | Streamlit</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">♧</div><div class="project-content"><h3>Job Market Skill Demand Analysis &amp; Career Recommendation</h3><p>Built an end-to-end NLP and machine-learning application that analyzes 15,000 job postings across 16 attributes to identify in-demand technical skills. Extracts and represents skills using TF-IDF, applies cosine similarity and supervised learning to match users with suitable career paths, and highlights skill gaps to guide career development. A React.js frontend communicates with a Flask API backend to deliver recommendations and analysis.</p><div class="project-foot"><span>Python | Flask | React.js | NLP</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">♙</div><div class="project-content"><h3>AWS Customer Churn Prediction &amp; Analytics</h3><p>Contributed to a cloud-based customer churn analytics workflow, covering data cleaning, exploratory analysis, feature preparation, and comparative evaluation of machine-learning models. Used AWS S3 for cloud data storage and Amazon Athena with SQL to query data, then presented analytical findings and churn-related insights through an interactive Streamlit application.</p><div class="project-foot"><span>Python | AWS | ML | Streamlit</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">▤</div><div class="project-content"><h3>Student Feedback Classification</h3><p>Developed an NLP-based text classification application to organize student feedback by sentiment and review type. The workflow focuses on preparing written feedback for analysis, extracting useful text patterns, and applying Scikit-learn classification methods to distinguish feedback categories. The goal is to make large volumes of student comments easier to review and interpret.</p><div class="project-foot"><span>Python | NLP | Scikit-learn</span><span class="external">↗</span></div></div></article><article class="project-card">
+<div class="project-icon">◉</div>
+<div class="project-content">
+<h3>Goodbooks-10k Edge-Weighted Community Detection</h3>
+<p>Built a book network from the Goodbooks-10k dataset by connecting books that share reader-assigned tags. Implemented and compared three edge-weighting strategies, then applied the Louvain community detection algorithm to discover groups of related books. The project explores how network construction and edge strength influence the resulting communities and their structure.</p>
+<div class="project-foot"><span>Python | NetworkX | Louvain Algorithm | Graph Theory</span><span class="external">↗</span></div>
+</div>
+</article><article class="project-card"><div class="project-icon">↗</div><div class="project-content"><h3>Energy Consumption Prediction System</h3><p>Developed a predictive analytics workflow using historical energy-consumption data. Performed data cleaning, exploratory data analysis, and feature engineering to examine usage patterns and factors associated with consumption, then applied machine-learning modelling to estimate future energy demand. Visual summaries help communicate trends and support data-driven energy planning.</p><div class="project-foot"><span>Python | ML | Data Analysis</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">◷</div><div class="project-content"><h3>Road Traffic Analysis Dashboard</h3><p>Created an interactive Power BI dashboard for exploring road traffic accident data and identifying patterns relevant to road safety. The analysis examines driver demographics, vehicle categories, risk levels, and geographical distributions, using interactive visuals and analytical summaries to compare accident trends and surface areas that may require attention.</p><div class="project-foot"><span>Power BI | Data Analysis</span><span class="external">↗</span></div></div></article><article class="project-card"><div class="project-icon">‹/›</div><div class="project-content"><h3>Restaurant Management System</h3><p>Designed and developed a full-stack, database-driven restaurant operations application using Laravel and PHP with MySQL. Implemented core workflows for menu administration, table reservations, customer order processing, and feedback management, supported by responsive interfaces built with HTML, CSS, JavaScript, and Bootstrap. Includes administrative and staff-facing functionality for day-to-day restaurant operations.</p><div class="project-foot"><span>Laravel | PHP | MySQL | Bootstrap</span><span class="external">↗</span></div></div></article></div></section>
 <section id="certificates">
 <div class="section-title">Certificates &amp; Professional Learning</div>
 <div class="certificates-grid">
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/cisco-data-analytics-essentials.png" alt="Data Analytics Essentials certificate"></div>
+<div class="cert-art"><img alt="Data Analytics Essentials certificate" src="assets/certificates/cisco-data-analytics-essentials.png"/></div>
 <div class="cert-details"><h3>Data Analytics Essentials</h3><p>Cisco Networking Academy · Cisco Networking Academy</p><p>Excel · SQL · Tableau · Data Analytics</p></div>
-<a class="cert-link" href="https://www.credly.com/badges/caa2d377-5bb0-45a1-8ba0-2ce7b6336adb/public_url" target="_blank" rel="noopener noreferrer">View Credly Badge&nbsp; ↗</a>
+<a class="cert-link" href="https://www.credly.com/badges/caa2d377-5bb0-45a1-8ba0-2ce7b6336adb/public_url" rel="noopener noreferrer" target="_blank">View Credly Badge  ↗</a>
 </article>
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/linkedin-data-visualization-storytelling.png" alt="Data Visualization: Storytelling certificate"></div>
+<div class="cert-art"><img alt="Data Visualization: Storytelling certificate" src="assets/certificates/linkedin-data-visualization-storytelling.png"/></div>
 <div class="cert-details"><h3>Data Visualization: Storytelling</h3><p>LinkedIn Learning · LinkedIn Learning</p><p>Data Visualization · Data Storytelling</p></div>
-<a class="cert-link" href="https://www.linkedin.com/learning/certificates/aa76337c542044c0d775733ad0cab4541d74430f0664bb1796af0f0c453a8344?trk=share_certificate" target="_blank" rel="noopener noreferrer">View Certificate&nbsp; ↗</a>
+<a class="cert-link" href="https://www.linkedin.com/learning/certificates/aa76337c542044c0d775733ad0cab4541d74430f0664bb1796af0f0c453a8344?trk=share_certificate" rel="noopener noreferrer" target="_blank">View Certificate  ↗</a>
 </article>
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/linkedin-python-predictive-analytics.png" alt="Python: Working with Predictive Analytics certificate"></div>
+<div class="cert-art"><img alt="Python: Working with Predictive Analytics certificate" src="assets/certificates/linkedin-python-predictive-analytics.png"/></div>
 <div class="cert-details"><h3>Python: Working with Predictive Analytics</h3><p>LinkedIn Learning · LinkedIn Learning</p><p>Python · Predictive Analytics</p></div>
-<a class="cert-link" href="https://www.linkedin.com/learning/certificates/0e5c44cc9c9b5cc081304c2d8d6bb0bc5c62e868b34b6036e06f350cf533e145?trk=share_certificate" target="_blank" rel="noopener noreferrer">View Certificate&nbsp; ↗</a>
+<a class="cert-link" href="https://www.linkedin.com/learning/certificates/0e5c44cc9c9b5cc081304c2d8d6bb0bc5c62e868b34b6036e06f350cf533e145?trk=share_certificate" rel="noopener noreferrer" target="_blank">View Certificate  ↗</a>
 </article>
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/linkedin-deep-learning-getting-started.png" alt="Deep Learning: Getting Started certificate"></div>
+<div class="cert-art"><img alt="Deep Learning: Getting Started certificate" src="assets/certificates/linkedin-deep-learning-getting-started.png"/></div>
 <div class="cert-details"><h3>Deep Learning: Getting Started</h3><p>LinkedIn Learning · LinkedIn Learning</p><p>Deep Learning · AI · Generative AI · Python</p></div>
-<a class="cert-link" href="https://www.linkedin.com/learning/certificates/b236987e4ab6293a9bd8675f9e2a649d970b896fb7fa389a804a2c26b8e20381?trk=share_certificate" target="_blank" rel="noopener noreferrer">View Certificate&nbsp; ↗</a>
+<a class="cert-link" href="https://www.linkedin.com/learning/certificates/b236987e4ab6293a9bd8675f9e2a649d970b896fb7fa389a804a2c26b8e20381?trk=share_certificate" rel="noopener noreferrer" target="_blank">View Certificate  ↗</a>
 </article>
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/linkedin-introduction-to-data-science.png" alt="Introduction to Data Science certificate"></div>
+<div class="cert-art"><img alt="Introduction to Data Science certificate" src="assets/certificates/linkedin-introduction-to-data-science.png"/></div>
 <div class="cert-details"><h3>Introduction to Data Science</h3><p>LinkedIn Learning · LinkedIn Learning</p><p>Data Science Fundamentals</p></div>
-<a class="cert-link" href="https://www.linkedin.com/learning/certificates/a6c64fe1bc1d82a879dd7e094c5e54d5939fd89142026de1c2b3174e9e22840e?trk=share_certificate" target="_blank" rel="noopener noreferrer">View Certificate&nbsp; ↗</a>
+<a class="cert-link" href="https://www.linkedin.com/learning/certificates/a6c64fe1bc1d82a879dd7e094c5e54d5939fd89142026de1c2b3174e9e22840e?trk=share_certificate" rel="noopener noreferrer" target="_blank">View Certificate  ↗</a>
 </article>
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/google-ai-essentials.png" alt="Google AI Essentials certificate"></div>
+<div class="cert-art"><img alt="Google AI Essentials certificate" src="assets/certificates/google-ai-essentials.png"/></div>
 <div class="cert-details"><h3>Google AI Essentials</h3><p>Google · Coursera · Coursera Specialization · 5 courses</p><p>AI tools · Prompting · Responsible AI</p></div>
-<a class="cert-link" href="https://coursera.org/verify/specialization/RA1IOBN6LHZT" target="_blank" rel="noopener noreferrer">Verify Certificate&nbsp; ↗</a>
+<a class="cert-link" href="https://coursera.org/verify/specialization/RA1IOBN6LHZT" rel="noopener noreferrer" target="_blank">Verify Certificate  ↗</a>
 </article>
 <article class="cert-card">
-<div class="cert-art"><img src="assets/certificates/coursera-data-analysis-python.png" alt="Data Analysis with Python certificate"></div>
+<div class="cert-art"><img alt="Data Analysis with Python certificate" src="assets/certificates/coursera-data-analysis-python.png"/></div>
 <div class="cert-details"><h3>Data Analysis with Python</h3><p>Coursera · Coursera</p><p>Python · Data Analysis</p></div>
-<a class="cert-link" href="https://coursera.org/share/69bf7e471af88d91c44ca512201ddd36" target="_blank" rel="noopener noreferrer">View Certificate&nbsp; ↗</a>
+<a class="cert-link" href="https://coursera.org/share/69bf7e471af88d91c44ca512201ddd36" rel="noopener noreferrer" target="_blank">View Certificate  ↗</a>
 </article>
 </div>
 </section>
@@ -158,7 +177,6 @@ footer{border-top:1px solid var(--line);padding:14px 0;color:#71817d;font-size:1
 <div class="edu-item"><div class="edu-icon">♧</div><div><h3>BSc (Hons) in Data Science</h3><p>Sabaragamuwa University of Sri Lanka</p></div><span class="edu-date">2023 – Present</span></div>
 <div class="edu-item"><div class="edu-icon">✦</div><div><h3>G.C.E. Advanced Level – Physical Science</h3><p>MR/Narandeniya National School · Results: A, B, C</p></div><span class="edu-date">2022 / 2023</span></div></div></div>
 <div id="skills"><h2 class="section-title">Technical Skills</h2><div class="skills-wrap"><span>Python</span><span>Java</span><span>JavaScript</span><span>PHP</span><span>React.js</span><span>Flask</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Power BI</span><span>Tableau</span><span>MySQL</span><span>MongoDB</span><span>HTML</span><span>CSS</span><span>Laravel</span><span>Bootstrap</span></div></div></div></section>
-
 <section id="activities"><div class="activities-contact"><div><h2 class="section-title">Volunteering &amp; Activities</h2><div class="activity-list">
 <div class="activity-row"><div class="activity-icon">♧</div><div><strong>IEEE Women in Engineering (WIE)</strong><small>Design Group Member</small></div></div>
 <div class="activity-row"><div class="activity-icon">♡</div><div><strong>STEMUP</strong><small>Volunteer</small></div></div>
